@@ -28,7 +28,7 @@ mdurl==0.1.2
 mlx==0.31.2
 mlx-lm @ git+https://github.com/ml-explore/mlx-lm.git@ed1fca4cef15a824c5f1702c80f70b4cffc8e4dd
 mlx-metal==0.31.2
-mlx-vlm @ git+https://github.com/Blaizzy/mlx-vlm.git@7a28df17e804270cd809a545e73cb3f6e0d64e09
+mlx-vlm @ git+https://github.com/Blaizzy/mlx-vlm.git@d02eee1d51170e8d46e4266261445134c0535979
 nest-asyncio==1.6.0
 outlines @ git+https://github.com/dottxt-ai/outlines.git@222ca17254ca0a4de1961e16872efe917b8e3498
 outlines-core==0.1.26
